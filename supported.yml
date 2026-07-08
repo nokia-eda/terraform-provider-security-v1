@@ -1,0 +1,41 @@
+datasources:
+  - model_name: app_group
+    oas_endpoint: /apps/security.eda.nokia.com
+    oas_schema: AppGroup
+  - model_name: resource_list
+    oas_endpoint: /apps/security.eda.nokia.com/v1
+    oas_schema: ResourceList
+  - model_name: keychain_deployment_list
+    oas_endpoint: /apps/security.eda.nokia.com/v1/namespaces/{namespace}/keychaindeployments
+    oas_schema: com.nokia.eda.security.v1.KeychainDeploymentList
+  - model_name: keychain_deployment
+    oas_endpoint: /apps/security.eda.nokia.com/v1/namespaces/{namespace}/keychaindeployments/{name}
+    oas_schema: com.nokia.eda.security.v1.KeychainDeployment
+  - model_name: keychain_list
+    oas_endpoint: /apps/security.eda.nokia.com/v1/namespaces/{namespace}/keychains
+    oas_schema: com.nokia.eda.security.v1.KeychainList
+  - model_name: keychain
+    oas_endpoint: /apps/security.eda.nokia.com/v1/namespaces/{namespace}/keychains/{name}
+    oas_schema: com.nokia.eda.security.v1.Keychain
+
+resources:
+  - model_name: keychain_deployment
+    oas_endpoint: /apps/security.eda.nokia.com/v1/namespaces/{namespace}/keychaindeployments
+    oas_schema: com.nokia.eda.security.v1.KeychainDeployment
+  - model_name: keychain
+    oas_endpoint: /apps/security.eda.nokia.com/v1/namespaces/{namespace}/keychains
+    oas_schema: com.nokia.eda.security.v1.Keychain
+
+qualified:
+  datasources:
+    - oas_schema: IntentTargets
+      get: /apps/security.eda.nokia.com/v1/namespaces/{namespace}/keychaindeployments/{name}/_targets
+    - oas_schema: ResourceHistory
+      get: /apps/security.eda.nokia.com/v1/namespaces/{namespace}/keychaindeployments/{name}/_revs
+    - oas_schema: UIResult
+      get: /apps/security.eda.nokia.com/v1/_ui/{pathname}
+    - oas_schema: com.nokia.eda.security.v1.KeychainDeployment_DeletedResources
+      get: /apps/security.eda.nokia.com/v1/namespaces/{namespace}/keychaindeployments/_deleted
+    - oas_schema: com.nokia.eda.security.v1.Keychain_DeletedResources
+      get: /apps/security.eda.nokia.com/v1/namespaces/{namespace}/keychains/_deleted
+  resources:
