@@ -23,7 +23,6 @@ description: |-
 ### Optional
 
 - `hash` (String) resource content will be returned as it was at the time of this git hash
-- `spec` (Attributes) KeychainSpec defines the desired state of Keychain (see [below for nested schema](#nestedatt--spec))
 
 ### Read-Only
 
@@ -32,26 +31,8 @@ description: |-
 - `deviations` (Attributes) (see [below for nested schema](#nestedatt--deviations))
 - `kind` (String)
 - `metadata` (Attributes) (see [below for nested schema](#nestedatt--metadata))
+- `spec` (Attributes) KeychainSpec defines the desired state of Keychain (see [below for nested schema](#nestedatt--spec))
 - `status` (Attributes) KeychainStatus defines the observed state of Keychain (see [below for nested schema](#nestedatt--status))
-
-<a id="nestedatt--spec"></a>
-### Nested Schema for `spec`
-
-Optional:
-
-- `keys` (Attributes List) List of keychain keys. (see [below for nested schema](#nestedatt--spec--keys))
-- `type` (String) Keychain type.
-
-<a id="nestedatt--spec--keys"></a>
-### Nested Schema for `spec.keys`
-
-Optional:
-
-- `algorithm` (String) Algorithm of the key.
-- `authentication_key` (String) Authentication key string.
-- `id` (String) Key ID. If not specified, IDs will be auto-allocated starting from 1.
-
-
 
 <a id="nestedatt--alarms"></a>
 ### Nested Schema for `alarms`
@@ -81,6 +62,25 @@ Read-Only:
 - `labels` (Map of String)
 - `name` (String)
 - `namespace` (String)
+
+
+<a id="nestedatt--spec"></a>
+### Nested Schema for `spec`
+
+Read-Only:
+
+- `keys` (Attributes List) List of keychain keys. (see [below for nested schema](#nestedatt--spec--keys))
+- `type` (String) Keychain type.
+
+<a id="nestedatt--spec--keys"></a>
+### Nested Schema for `spec.keys`
+
+Read-Only:
+
+- `algorithm` (String) Algorithm of the key.
+- `authentication_key` (String) Authentication key string.
+- `id` (String) Key ID. If not specified, IDs will be auto-allocated starting from 1.
+
 
 
 <a id="nestedatt--status"></a>

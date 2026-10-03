@@ -130,6 +130,7 @@ func KeychainResourceSchema(ctx context.Context) schema.Schema {
 							Attributes: map[string]schema.Attribute{
 								"algorithm": schema.StringAttribute{
 									Optional:            true,
+									Computed:            true,
 									Description:         "Algorithm of the key.",
 									MarkdownDescription: "Algorithm of the key.",
 									Validators: []validator.String{
@@ -145,6 +146,7 @@ func KeychainResourceSchema(ctx context.Context) schema.Schema {
 								},
 								"id": schema.StringAttribute{
 									Optional:            true,
+									Computed:            true,
 									Description:         "Key ID. If not specified, IDs will be auto-allocated starting from 1.",
 									MarkdownDescription: "Key ID. If not specified, IDs will be auto-allocated starting from 1.",
 									Validators: []validator.String{
@@ -172,6 +174,7 @@ func KeychainResourceSchema(ctx context.Context) schema.Schema {
 						Validators: []validator.String{
 							stringvalidator.OneOf(
 								"TCPMD5",
+								"OSPF",
 							),
 						},
 					},

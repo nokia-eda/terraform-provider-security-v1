@@ -191,32 +191,32 @@
                     {
                         "name": "spec",
                         "single_nested": {
-                            "computed_optional_required": "optional",
+                            "computed_optional_required": "computed",
                             "attributes": [
                                 {
                                     "name": "keys",
                                     "list_nested": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "nested_object": {
                                             "attributes": [
                                                 {
                                                     "name": "algorithm",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "Algorithm of the key."
                                                     }
                                                 },
                                                 {
                                                     "name": "authentication_key",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "Authentication key string."
                                                     }
                                                 },
                                                 {
                                                     "name": "id",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "Key ID. If not specified, IDs will be auto-allocated starting from 1."
                                                     }
                                                 }
@@ -228,7 +228,7 @@
                                 {
                                     "name": "type",
                                     "string": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "description": "Keychain type."
                                     }
                                 }
@@ -370,19 +370,19 @@
                     {
                         "name": "spec",
                         "single_nested": {
-                            "computed_optional_required": "optional",
+                            "computed_optional_required": "computed",
                             "attributes": [
                                 {
                                     "name": "keychain",
                                     "string": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "description": "Reference to a Keychain"
                                     }
                                 },
                                 {
                                     "name": "node",
                                     "string": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "description": "Reference to a Node on which to push the BgpGroup"
                                     }
                                 }
@@ -550,19 +550,19 @@
                                     {
                                         "name": "spec",
                                         "single_nested": {
-                                            "computed_optional_required": "optional",
+                                            "computed_optional_required": "computed",
                                             "attributes": [
                                                 {
                                                     "name": "keychain",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "Reference to a Keychain"
                                                     }
                                                 },
                                                 {
                                                     "name": "node",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "Reference to a Node on which to push the BgpGroup"
                                                     }
                                                 }
@@ -740,32 +740,32 @@
                                     {
                                         "name": "spec",
                                         "single_nested": {
-                                            "computed_optional_required": "optional",
+                                            "computed_optional_required": "computed",
                                             "attributes": [
                                                 {
                                                     "name": "keys",
                                                     "list_nested": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "nested_object": {
                                                             "attributes": [
                                                                 {
                                                                     "name": "algorithm",
                                                                     "string": {
-                                                                        "computed_optional_required": "optional",
+                                                                        "computed_optional_required": "computed",
                                                                         "description": "Algorithm of the key."
                                                                     }
                                                                 },
                                                                 {
                                                                     "name": "authentication_key",
                                                                     "string": {
-                                                                        "computed_optional_required": "optional",
+                                                                        "computed_optional_required": "computed",
                                                                         "description": "Authentication key string."
                                                                     }
                                                                 },
                                                                 {
                                                                     "name": "id",
                                                                     "string": {
-                                                                        "computed_optional_required": "optional",
+                                                                        "computed_optional_required": "computed",
                                                                         "description": "Key ID. If not specified, IDs will be auto-allocated starting from 1."
                                                                     }
                                                                 }
@@ -777,7 +777,7 @@
                                                 {
                                                     "name": "type",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "Keychain type."
                                                     }
                                                 }
@@ -1056,7 +1056,7 @@
                                                 {
                                                     "name": "algorithm",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed_optional",
                                                         "description": "Algorithm of the key.",
                                                         "validators": [
                                                             {
@@ -1082,7 +1082,7 @@
                                                 {
                                                     "name": "id",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed_optional",
                                                         "description": "Key ID. If not specified, IDs will be auto-allocated starting from 1.",
                                                         "validators": [
                                                             {
@@ -1131,7 +1131,7 @@
                                                             "path": "github.com/hashicorp/terraform-plugin-framework-validators/stringvalidator"
                                                         }
                                                     ],
-                                                    "schema_definition": "stringvalidator.OneOf(\n\"TCPMD5\",\n)"
+                                                    "schema_definition": "stringvalidator.OneOf(\n\"TCPMD5\",\n\"OSPF\",\n)"
                                                 }
                                             }
                                         ]

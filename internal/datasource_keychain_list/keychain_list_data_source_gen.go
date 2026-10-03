@@ -107,17 +107,17 @@ func KeychainListDataSourceSchema(ctx context.Context) schema.Schema {
 									NestedObject: schema.NestedAttributeObject{
 										Attributes: map[string]schema.Attribute{
 											"algorithm": schema.StringAttribute{
-												Optional:            true,
+												Computed:            true,
 												Description:         "Algorithm of the key.",
 												MarkdownDescription: "Algorithm of the key.",
 											},
 											"authentication_key": schema.StringAttribute{
-												Optional:            true,
+												Computed:            true,
 												Description:         "Authentication key string.",
 												MarkdownDescription: "Authentication key string.",
 											},
 											"id": schema.StringAttribute{
-												Optional:            true,
+												Computed:            true,
 												Description:         "Key ID. If not specified, IDs will be auto-allocated starting from 1.",
 												MarkdownDescription: "Key ID. If not specified, IDs will be auto-allocated starting from 1.",
 											},
@@ -128,12 +128,12 @@ func KeychainListDataSourceSchema(ctx context.Context) schema.Schema {
 											},
 										},
 									},
-									Optional:            true,
+									Computed:            true,
 									Description:         "List of keychain keys.",
 									MarkdownDescription: "List of keychain keys.",
 								},
 								"type": schema.StringAttribute{
-									Optional:            true,
+									Computed:            true,
 									Description:         "Keychain type.",
 									MarkdownDescription: "Keychain type.",
 								},
@@ -143,7 +143,7 @@ func KeychainListDataSourceSchema(ctx context.Context) schema.Schema {
 									AttrTypes: SpecValue{}.AttributeTypes(ctx),
 								},
 							},
-							Optional:            true,
+							Computed:            true,
 							Description:         "KeychainSpec defines the desired state of Keychain",
 							MarkdownDescription: "KeychainSpec defines the desired state of Keychain",
 						},

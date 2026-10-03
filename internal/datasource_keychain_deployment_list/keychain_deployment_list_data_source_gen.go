@@ -104,12 +104,12 @@ func KeychainDeploymentListDataSourceSchema(ctx context.Context) schema.Schema {
 						"spec": schema.SingleNestedAttribute{
 							Attributes: map[string]schema.Attribute{
 								"keychain": schema.StringAttribute{
-									Optional:            true,
+									Computed:            true,
 									Description:         "Reference to a Keychain",
 									MarkdownDescription: "Reference to a Keychain",
 								},
 								"node": schema.StringAttribute{
-									Optional:            true,
+									Computed:            true,
 									Description:         "Reference to a Node on which to push the BgpGroup",
 									MarkdownDescription: "Reference to a Node on which to push the BgpGroup",
 								},
@@ -119,7 +119,7 @@ func KeychainDeploymentListDataSourceSchema(ctx context.Context) schema.Schema {
 									AttrTypes: SpecValue{}.AttributeTypes(ctx),
 								},
 							},
-							Optional:            true,
+							Computed:            true,
 							Description:         "KeychainDeploymentSpec defines the desired state of KeychainDeployment",
 							MarkdownDescription: "KeychainDeploymentSpec defines the desired state of KeychainDeployment",
 						},

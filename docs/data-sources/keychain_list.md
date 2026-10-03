@@ -35,10 +35,6 @@ description: |-
 <a id="nestedatt--items"></a>
 ### Nested Schema for `items`
 
-Optional:
-
-- `spec` (Attributes) KeychainSpec defines the desired state of Keychain (see [below for nested schema](#nestedatt--items--spec))
-
 Read-Only:
 
 - `alarms` (Attributes) (see [below for nested schema](#nestedatt--items--alarms))
@@ -46,26 +42,8 @@ Read-Only:
 - `deviations` (Attributes) (see [below for nested schema](#nestedatt--items--deviations))
 - `kind` (String)
 - `metadata` (Attributes) (see [below for nested schema](#nestedatt--items--metadata))
+- `spec` (Attributes) KeychainSpec defines the desired state of Keychain (see [below for nested schema](#nestedatt--items--spec))
 - `status` (Attributes) KeychainStatus defines the observed state of Keychain (see [below for nested schema](#nestedatt--items--status))
-
-<a id="nestedatt--items--spec"></a>
-### Nested Schema for `items.spec`
-
-Optional:
-
-- `keys` (Attributes List) List of keychain keys. (see [below for nested schema](#nestedatt--items--spec--keys))
-- `type` (String) Keychain type.
-
-<a id="nestedatt--items--spec--keys"></a>
-### Nested Schema for `items.spec.keys`
-
-Optional:
-
-- `algorithm` (String) Algorithm of the key.
-- `authentication_key` (String) Authentication key string.
-- `id` (String) Key ID. If not specified, IDs will be auto-allocated starting from 1.
-
-
 
 <a id="nestedatt--items--alarms"></a>
 ### Nested Schema for `items.alarms`
@@ -95,6 +73,25 @@ Read-Only:
 - `labels` (Map of String)
 - `name` (String)
 - `namespace` (String)
+
+
+<a id="nestedatt--items--spec"></a>
+### Nested Schema for `items.spec`
+
+Read-Only:
+
+- `keys` (Attributes List) List of keychain keys. (see [below for nested schema](#nestedatt--items--spec--keys))
+- `type` (String) Keychain type.
+
+<a id="nestedatt--items--spec--keys"></a>
+### Nested Schema for `items.spec.keys`
+
+Read-Only:
+
+- `algorithm` (String) Algorithm of the key.
+- `authentication_key` (String) Authentication key string.
+- `id` (String) Key ID. If not specified, IDs will be auto-allocated starting from 1.
+
 
 
 <a id="nestedatt--items--status"></a>

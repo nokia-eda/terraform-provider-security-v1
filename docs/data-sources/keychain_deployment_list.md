@@ -35,10 +35,6 @@ description: |-
 <a id="nestedatt--items"></a>
 ### Nested Schema for `items`
 
-Optional:
-
-- `spec` (Attributes) KeychainDeploymentSpec defines the desired state of KeychainDeployment (see [below for nested schema](#nestedatt--items--spec))
-
 Read-Only:
 
 - `alarms` (Attributes) (see [below for nested schema](#nestedatt--items--alarms))
@@ -46,16 +42,8 @@ Read-Only:
 - `deviations` (Attributes) (see [below for nested schema](#nestedatt--items--deviations))
 - `kind` (String)
 - `metadata` (Attributes) (see [below for nested schema](#nestedatt--items--metadata))
+- `spec` (Attributes) KeychainDeploymentSpec defines the desired state of KeychainDeployment (see [below for nested schema](#nestedatt--items--spec))
 - `status` (Attributes) KeychainDeploymentStatus defines the observed state of KeychainDeployment (see [below for nested schema](#nestedatt--items--status))
-
-<a id="nestedatt--items--spec"></a>
-### Nested Schema for `items.spec`
-
-Optional:
-
-- `keychain` (String) Reference to a Keychain
-- `node` (String) Reference to a Node on which to push the BgpGroup
-
 
 <a id="nestedatt--items--alarms"></a>
 ### Nested Schema for `items.alarms`
@@ -85,6 +73,15 @@ Read-Only:
 - `labels` (Map of String)
 - `name` (String)
 - `namespace` (String)
+
+
+<a id="nestedatt--items--spec"></a>
+### Nested Schema for `items.spec`
+
+Read-Only:
+
+- `keychain` (String) Reference to a Keychain
+- `node` (String) Reference to a Node on which to push the BgpGroup
 
 
 <a id="nestedatt--items--status"></a>
